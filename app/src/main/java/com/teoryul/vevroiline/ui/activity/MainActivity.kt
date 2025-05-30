@@ -1,4 +1,4 @@
-package com.teoryul.vevroiline
+package com.teoryul.vevroiline.ui.activity
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
@@ -12,6 +12,7 @@ import com.teoryul.vevroiline.ui.camera.CameraScreen
 import com.teoryul.vevroiline.ui.theme.VEvroIliNeTheme
 
 class MainActivity : ComponentActivity() {
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()

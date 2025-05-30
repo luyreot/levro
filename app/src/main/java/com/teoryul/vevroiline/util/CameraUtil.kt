@@ -23,12 +23,14 @@ import com.google.mlkit.vision.text.TextRecognition
 import com.google.mlkit.vision.text.latin.TextRecognizerOptions
 import java.io.ByteArrayOutputStream
 import kotlin.math.max
+import kotlin.math.sqrt
 
 @OptIn(ExperimentalGetImage::class)
 fun startCamera(
     previewView: PreviewView,
     lifecycleOwner: LifecycleOwner,
     context: Context,
+    roiScale: Float,
     onRectCalculated: (RectF) -> Unit,
     onTextFound: (String) -> Unit
 ) {
@@ -53,8 +55,9 @@ fun startCamera(
             val rotatedWidth = rotatedBitmap.width
             val rotatedHeight = rotatedBitmap.height
 
-            val roiWidth = (rotatedWidth * 0.55f).toInt()
-            val roiHeight = (rotatedHeight * 0.15f).toInt()
+            val roiWidth = (rotatedWidth * roiScale).toInt()
+            val heightScale = 0.05f + 0.075f * sqrt(roiScale)
+            val roiHeight = (rotatedHeight * heightScale).toInt()
             val roiLeft = (rotatedWidth - roiWidth) / 2
             val roiTop = (rotatedHeight - roiHeight) / 2
 
