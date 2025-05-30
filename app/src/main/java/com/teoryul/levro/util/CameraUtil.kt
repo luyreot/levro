@@ -9,6 +9,7 @@ import android.graphics.Rect
 import android.graphics.RectF
 import android.graphics.YuvImage
 import androidx.annotation.OptIn
+import androidx.camera.core.Camera
 import androidx.camera.core.CameraSelector
 import androidx.camera.core.ExperimentalGetImage
 import androidx.camera.core.ImageAnalysis
@@ -19,6 +20,7 @@ import androidx.camera.view.PreviewView
 import androidx.core.content.ContextCompat
 import androidx.lifecycle.LifecycleOwner
 import com.google.mlkit.vision.common.InputImage
+import com.google.mlkit.vision.text.Text
 import com.google.mlkit.vision.text.TextRecognition
 import com.google.mlkit.vision.text.latin.TextRecognizerOptions
 import java.io.ByteArrayOutputStream
@@ -32,9 +34,11 @@ fun startCamera(
     context: Context,
     roiScale: Float,
     onRectCalculated: (RectF) -> Unit,
-    onTextFound: (String) -> Unit
+    onTextFound: (Text) -> Unit,
+    onCameraInitialized: (Camera) -> Unit
 ) {
     val cameraProviderFuture = ProcessCameraProvider.getInstance(context)
+
     cameraProviderFuture.addListener({
         val cameraProvider = cameraProviderFuture.get()
 
@@ -72,8 +76,8 @@ fun startCamera(
             val inputImage = InputImage.fromBitmap(roiBitmap, 0)
 
             recognizer.process(inputImage)
-                .addOnSuccessListener { result ->
-                    onTextFound(result.text)
+                .addOnSuccessListener { text ->
+                    onTextFound(text)
                 }
                 .addOnFailureListener { it.printStackTrace() }
                 .addOnCompleteListener {
@@ -92,7 +96,12 @@ fun startCamera(
 
         val cameraSelector = CameraSelector.DEFAULT_BACK_CAMERA
         cameraProvider.unbindAll()
-        cameraProvider.bindToLifecycle(lifecycleOwner, cameraSelector, preview, imageAnalyzer)
+        cameraProvider.bindToLifecycle(
+            lifecycleOwner,
+            cameraSelector,
+            preview,
+            imageAnalyzer
+        ).let(onCameraInitialized)
     }, ContextCompat.getMainExecutor(context))
 }
 

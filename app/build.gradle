@@ -65,4 +65,7 @@ dependencies {
     implementation libs.text.recognition
 
     implementation libs.timber
+
+    implementation libs.koin.android
+    implementation libs.koin.androidx.compose
 }
