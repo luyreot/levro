@@ -1,4 +1,4 @@
-package com.teoryul.vevroiline
+package com.teoryul.levro
 
 import org.junit.Test
 

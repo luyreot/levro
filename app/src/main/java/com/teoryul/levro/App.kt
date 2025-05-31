@@ -1,7 +1,7 @@
-package com.teoryul.vevroiline
+package com.teoryul.levro
 
 import android.app.Application
-import com.teoryul.vevroiline.util.AppUtils.isRelease
+import com.teoryul.levro.util.AppUtils.isRelease
 import timber.log.Timber
 
 class App : Application() {

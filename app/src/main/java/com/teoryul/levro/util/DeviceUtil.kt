@@ -1,4 +1,4 @@
-package com.teoryul.vevroiline.util
+package com.teoryul.levro.util
 
 import android.annotation.SuppressLint
 import android.app.Activity

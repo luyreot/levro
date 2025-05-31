@@ -1,4 +1,4 @@
-package com.teoryul.vevroiline.ui.camera
+package com.teoryul.levro.ui.camera
 
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue

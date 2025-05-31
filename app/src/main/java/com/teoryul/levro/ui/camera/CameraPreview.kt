@@ -1,4 +1,4 @@
-package com.teoryul.vevroiline.ui.camera
+package com.teoryul.levro.ui.camera
 
 import android.content.Context
 import android.graphics.RectF
@@ -14,7 +14,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.viewinterop.AndroidView
 import androidx.lifecycle.LifecycleOwner
-import com.teoryul.vevroiline.util.startCamera
+import com.teoryul.levro.util.startCamera
 
 @Composable
 fun CameraView(

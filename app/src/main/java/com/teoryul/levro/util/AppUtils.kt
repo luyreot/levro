@@ -1,6 +1,6 @@
-package com.teoryul.vevroiline.util
+package com.teoryul.levro.util
 
-import com.teoryul.vevroiline.BuildConfig
+import com.teoryul.levro.BuildConfig
 
 object AppUtils {
 

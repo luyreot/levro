@@ -5,11 +5,11 @@ plugins {
 }
 
 android {
-    namespace 'com.teoryul.vevroiline'
+    namespace 'com.teoryul.levro'
     compileSdk 35
 
     defaultConfig {
-        applicationId "com.teoryul.vevroiline"
+        applicationId "com.teoryul.levro"
         minSdk 28
         targetSdk 35
         versionCode 1

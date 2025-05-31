@@ -1,4 +1,4 @@
-package com.teoryul.vevroiline.ui.camera
+package com.teoryul.levro.ui.camera
 
 import android.graphics.RectF
 import androidx.compose.foundation.background
