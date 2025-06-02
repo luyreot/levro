@@ -1,3 +1,16 @@
 <resources>
     <string name="app_name">Levro</string>
+
+    <!-- Home screen-->
+    <string name="home_screen_alert_camera_permission_title">Camera Permission Required</string>
+    <string name="home_screen_alert_camera_permission_desc">We use the camera to detect and convert prices in real time.</string>
+    <string name="home_screen_alert_camera_permission_btn_allow">Allow</string>
+    <string name="home_screen_alert_camera_permission_btn_cancel">Cancel</string>
+    <string name="home_screen_camera_permission_denied_txt">Camera permission is needed to use this feature.</string>
+    <string name="home_screen_camera_permission_denied_btn_try_again">Try Again</string>
+    <string name="price_legend_dialog_title">Legend</string>
+    <string name="price_legend_dialog_best">Highly reliable</string>
+    <string name="price_legend_dialog_middle">Possibly correct</string>
+    <string name="price_legend_dialog_worst">Low confidence</string>
+    <string name="price_legend_dialog_btn_close">Close</string>
 </resources>

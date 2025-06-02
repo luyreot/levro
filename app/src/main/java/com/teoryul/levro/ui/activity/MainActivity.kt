@@ -8,7 +8,7 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Scaffold
 import androidx.compose.ui.Modifier
-import com.teoryul.levro.ui.camera.CameraScreen
+import com.teoryul.levro.ui.home.HomeScreen
 import com.teoryul.levro.ui.theme.LevroTheme
 
 class MainActivity : ComponentActivity() {
@@ -19,7 +19,7 @@ class MainActivity : ComponentActivity() {
         setContent {
             LevroTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-                    CameraScreen(
+                    HomeScreen(
                         modifier = Modifier.padding(innerPadding)
                     )
                 }

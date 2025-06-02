@@ -1,6 +1,7 @@
 package com.teoryul.levro
 
 import android.app.Application
+import com.teoryul.levro.di.dataKoinModule
 import com.teoryul.levro.di.viewModelKoinModule
 import com.teoryul.levro.util.AppUtils.isRelease
 import org.koin.android.ext.koin.androidContext
@@ -23,6 +24,7 @@ class App : Application() {
             androidContext(this@App)
 
             modules(
+                dataKoinModule,
                 viewModelKoinModule
             )
         }
