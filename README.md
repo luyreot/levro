@@ -1,0 +1,1 @@
+Check and verify pricing of goods before and after Bulgaria adopts the Euro. Point the camera towards a price tag and see its coverted price amount. Works in both directions: Lev -> Euro, Euro -> Lev.
